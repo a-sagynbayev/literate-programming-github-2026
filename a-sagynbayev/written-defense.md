@@ -9,7 +9,7 @@ Final project written defense
 Design decision 1
 -----------------
 
-* [Pull request](https://github.com/link-to-pull-request)
+* [Pull request](https://github.com/bjones1/dprint-plugin-markdown/pull/7)
 
 * File: `indented-code-tabs-spec.md`
 
